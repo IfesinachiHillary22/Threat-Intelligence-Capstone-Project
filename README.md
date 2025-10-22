@@ -94,6 +94,14 @@ This project demonstrates operational skills in:
 
 ## 📸 Project Preview
 
+![Virus Total Analysis](https://github.com/user-attachments/assets/0ba8fe6f-3917-48ee-8cfe-d4d318077756)
+
+![wazuh server](https://github.com/user-attachments/assets/45c3a2ba-cee4-49ac-8dde-76eea45c0351)
+
+![VIrustotal Analysis](https://github.com/user-attachments/assets/9948203c-c98d-44d1-907b-0feae619f9a3)
+
+<img width="1852" height="920" alt="AbuseIPDB-137 184 34 4" src="https://github.com/user-attachments/assets/19e6e0a5-2317-4be3-bd23-c8c67dfc8029" />
+
 
 
 ---
